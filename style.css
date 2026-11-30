@@ -1,0 +1,109 @@
+
+/*
+========================
+LIFELINE | Community Resource Guide
+Arnelle Comrie
+November 2026
+========================
+*/
+
+/* Main website */
+body {
+  font-family: Arial, sans-serif;
+  background-image: url('bricksblue.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  color: #fff;
+  margin: 0;
+}
+
+/* Header */
+header {
+  background-color: #020887;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  font-size: 40px;
+}
+
+/* Navigation */
+nav {
+  margin-top: 20px;
+}
+
+button {
+  background-color: #E0B354;
+  color: #222;
+  border: none;
+  padding: 12px 20px;
+  margin: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #F4F0E8;
+}
+
+/* Page sections */
+.page {
+  padding: 40px;
+  text-align: center;
+  min-height: 400px;
+}
+
+/* Hide pages */
+.hidden {
+  display: none;
+}
+
+/* Welcome highlight */
+.highlight {
+  background-color: #E0B354;
+  color: #222;
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+/* Resource cards */
+.resource-card {
+  background-color: #E0B354;
+  color: #222;
+  border: 5px groove #fff;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 500px;
+  border-radius: 10px;
+  border-left: 5px solid #174C3C;
+  text-align: left;
+}
+
+/* Resource links */
+.resource-card a,
+.highlight a {
+  color: #020887;
+  font-weight: bold;
+}
+
+/* Search bar */
+input {
+  padding: 12px;
+  width: 80%;
+  max-width: 400px;
+  margin: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: #020887;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}

@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<!--
+WWW.LIFELINE.COM
+Arnelle Comrie
+November 2026
+-->
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LifeLine | Community Resource Guide</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>LIFELINE</h1>
+    <p>Find Help. Find Housing. Find Hope.</p>
+
+    <!-- Navigation buttons -->
+    <nav>
+      <button data-page="home">HOME</button>
+      <button data-page="housing">HOUSING</button>
+      <button data-page="resources">RESOURCES</button>
+      <button data-page="about">ABOUT</button>
+    </nav>
+  </header>
+
+  <!-- HOME PAGE -->
+  <section id="home" class="page">
+
+    <h2>Finding Help Should Be Easier.</h2>
+
+    <p>
+      Welcome to LifeLine, a resource guide designed
+      to help individuals find housing, shelter and
+      essential community services.
+    </p>
+
+    <div class="highlight">
+      <h3>Need Emergency Shelter?</h3>
+      <p>Call 311 to request emergency shelter placement.</p>
+      <a href="tel:311">Call 311</a>
+    </div>
+
+  </section>
+
+  <!-- HOUSING PAGE -->
+  <section id="housing" class="page hidden">
+
+    <h2>Housing & Shelter</h2>
+
+    <div class="resource-card">
+      <h3>Emergency Shelter</h3>
+      <p>Connect with emergency shelter services.</p>
+
+      <a href="https://chicagohomeless.org/need-help/emergency-shelter/"
+         target="_blank" rel="noopener noreferrer">
+        Learn More
+      </a>
+    </div>
+
+    <div class="resource-card">
+      <h3>Coordinated Entry</h3>
+      <p>Explore housing assessments and housing support.</p>
+
+      <a href="https://allchicago.org/coordinated-entry-system/"
+         target="_blank" rel="noopener noreferrer">
+        Learn More
+      </a>
+    </div>
+
+    <div class="resource-card">
+      <h3>Housing Prevention</h3>
+      <p>Explore resources to help prevent housing loss.</p>
+
+      <a href="https://211metrochicago.org/"
+         target="_blank" rel="noopener noreferrer">
+        Find Assistance
+      </a>
+    </div>
+
+  </section>
+
+  <!-- RESOURCES PAGE -->
+  <section id="resources" class="page hidden">
+
+    <h2>Community Resources</h2>
+
+    <p>Search for food, employment, housing and support.</p>
+
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search for resources..."
+    >
+
+    <div id="resourceContainer"></div>
+
+  </section>
+
+  <!-- ABOUT PAGE -->
+  <section id="about" class="page hidden">
+
+    <h2>About LifeLine</h2>
+
+    <p>
+      LifeLine is a concept for a website that helps
+      people navigate community resources and find
+      support during difficult circumstances.
+    </p>
+
+    <p>
+      Finding housing, food, employment and assistance
+      should not feel impossible. This website brings
+      important resources together in one place.
+    </p>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>LifeLine | Community Resource Guide</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
