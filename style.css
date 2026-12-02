@@ -11,11 +11,12 @@ November 2026
 body {
   background-image: url('paper.gif');
   font-family: Arial, sans-serif;
+  margin: 0;
 }
 
 @font-face {
   font-family: 'graf';
-  src: url ('Graf.ttf');
+  src: url('Graf.ttf');
 }
 
 /* Header */
@@ -92,8 +93,8 @@ button:hover {
   margin: 20px auto;
   max-width: 500px;
   border-radius: 10px;
-  border-left: 5px solid #174C3C;
-  text-align: left;
+  border: 5px ridge #174C3C;
+  text-align: center;
 }
 
 /* Resource links */
