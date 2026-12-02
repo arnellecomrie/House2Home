@@ -10,13 +10,12 @@ November 2026
 /* Main website */
 body {
   font-family: Arial, sans-serif;
-  background-image: url('bricksblue.jpg');
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  background-position: center;
-  color: #fff;
-  margin: 0;
+  background-image: url('paper.gif);
+}
+
+@font-face {
+  font-family: 'graf';
+    src: url (Graf.ttf);
 }
 
 /* Header */
@@ -28,6 +27,7 @@ header {
 }
 
 header h1 {
+  font-family: 'graf';
   font-size: 40px;
 }
 
