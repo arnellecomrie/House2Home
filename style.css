@@ -9,13 +9,13 @@ November 2026
 
 /* Main website */
 body {
-  font-family: Arial, sans-serif;
   background-image: url('paper.gif);
+  font-family: Arial, sans-serif;
 }
 
 @font-face {
   font-family: 'graf';
-    src: url (Graf.ttf);
+  src: url (Graf.ttf);
 }
 
 /* Header */
