@@ -1,137 +1,75 @@
 
-<!DOCTYPE html>
-<!--
-WWW.LIFELINE.COM
-Arnelle Comrie
-November 2026
--->
-
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>LifeLine | Community Resource Guide</title>
-
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-  <!-- HEADER -->
-  <header>
-    <h1>LIFELINE</h1>
-    <p>Find Help. Find Housing. Find Hope.</p>
-
-    <!-- Navigation buttons -->
-    <nav>
-      <button data-page="home">HOME</button>
-      <button data-page="housing">HOUSING</button>
-      <button data-page="resources">RESOURCES</button>
-      <button data-page="about">ABOUT</button>
-    </nav>
-  </header>
-
-  <!-- HOME PAGE -->
-  <section id="home" class="page">
-
-    <h2>Finding Help Should Be Easier.</h2>
-
+<section class="data-section" id="chicago-data">
+  <div class="data-heading">
+    <p class="eyebrow">CHICAGO BY THE NUMBERS</p>
+    <h2>Understanding Homelessness</h2>
     <p>
-      Welcome to LifeLine, a resource guide designed
-      to help individuals find housing, shelter and
-      essential community services.
+      Every number represents a person, a family, and a
+      community. Explore the latest available citywide data.
     </p>
+  </div>
 
-    <div class="highlight">
-      <h3>Need Emergency Shelter?</h3>
-      <p>Call 311 to request emergency shelter placement.</p>
-      <a href="tel:311">Call 311</a>
+  <div class="stat-cards">
+    <div class="stat-card">
+      <span>Total identified</span>
+      <strong>6,527</strong>
+      <small>People experiencing homelessness</small>
     </div>
 
-  </section>
-
-  <!-- HOUSING PAGE -->
-  <section id="housing" class="page hidden">
-
-    <h2>Housing & Shelter</h2>
-
-    <div class="resource-card">
-      <h3>Emergency Shelter</h3>
-      <p>Connect with emergency shelter services.</p>
-
-      <a href="https://chicagohomeless.org/need-help/emergency-shelter/"
-         target="_blank" rel="noopener noreferrer">
-        Learn More
-      </a>
+    <div class="stat-card">
+      <span>Sheltered</span>
+      <strong>4,886</strong>
+      <small>Living in shelter programs</small>
     </div>
 
-    <div class="resource-card">
-      <h3>Coordinated Entry</h3>
-      <p>Explore housing assessments and housing support.</p>
+    <div class="stat-card">
+      <span>Unsheltered</span>
+      <strong>1,641</strong>
+      <small>Street or other unsheltered locations</small>
+    </div>
+  </div>
 
-      <a href="https://allchicago.org/coordinated-entry-system/"
-         target="_blank" rel="noopener noreferrer">
-        Learn More
-      </a>
+  <div class="chart-panel">
+    <div class="chart-top">
+      <div>
+        <p class="eyebrow">EXPLORE THE DATA</p>
+        <h3>Population Breakdown</h3>
+      </div>
+
+      <label for="dataSelector">Choose a category</label>
+      <select id="dataSelector">
+        <option value="housing">Sheltered vs. Unsheltered</option>
+        <option value="age">Age distribution</option>
+        <option value="race">Race & ethnicity</option>
+        <option value="sex">Sex at birth</option>
+      </select>
     </div>
 
-    <div class="resource-card">
-      <h3>Housing Prevention</h3>
-      <p>Explore resources to help prevent housing loss.</p>
-
-      <a href="https://211metrochicago.org/"
-         target="_blank" rel="noopener noreferrer">
-        Find Assistance
-      </a>
+    <div class="chart-container">
+      <canvas id="homelessChart"></canvas>
     </div>
 
-  </section>
+    <p id="chartDescription" class="chart-description"
+       aria-live="polite">
+      Approximately three out of four people counted
+      were staying in sheltered programs.
+    </p>
+  </div>
 
-  <!-- RESOURCES PAGE -->
-  <section id="resources" class="page hidden">
-
-    <h2>Community Resources</h2>
-
-    <p>Search for food, employment, housing and support.</p>
-
-    <input
-      type="text"
-      id="searchInput"
-      placeholder="Search for resources..."
-    >
-
-    <div id="resourceContainer"></div>
-
-  </section>
-
-  <!-- ABOUT PAGE -->
-  <section id="about" class="page hidden">
-
-    <h2>About LifeLine</h2>
-
+  <div class="data-note">
+    <strong>About this data</strong>
     <p>
-      LifeLine is a concept for a website that helps
-      people navigate community resources and find
-      support during difficult circumstances.
+      Data comes from the City of Chicago 2026 Point-in-Time
+      Count, conducted January 22, 2026. The count represents
+      a one-night snapshot, not everyone who experienced
+      homelessness throughout the year.
     </p>
-
     <p>
-      Finding housing, food, employment and assistance
-      should not feel impossible. This website brings
-      important resources together in one place.
+      Source: City of Chicago DFSS and University of Illinois
+      Chicago, 2026 Point-in-Time Count & Survey Report.
     </p>
+  </div>
+</section>
 
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <p>LifeLine | Community Resource Guide</p>
-  </footer>
-
-  <!-- JAVASCRIPT -->
-  <script src="script.js"></script>
-
-</body>
-</html>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
