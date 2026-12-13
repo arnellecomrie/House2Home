@@ -1,99 +1,166 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>LifeLine | Chicago Community Resources</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<section class="page" id="resources">
-  <h2>Chicago Community Resources</h2>
-  <p>Search for local housing, food, employment, and community support.</p>
+<header>
+  <h1>LifeLine</h1>
+  <p>Find Help. Find Housing. Find Hope.</p>
 
-  <input
-    type="search"
-    id="searchInput"
-    placeholder="Search resources..."
-    aria-label="Search resources"
-  >
+  <nav>
+    <button data-page="home">Home</button>
+    <button data-page="resources">Resources</button>
+    <button data-page="about">About</button>
+  </nav>
+</header>
 
-  <div id="resourceContainer"></div>
-</section>
-  
-<section class="data-section" id="chicago-data">
-  <div class="data-heading">
-    <p class="eyebrow">CHICAGO BY THE NUMBERS</p>
-    <h2>Understanding Homelessness</h2>
+<main>
+
+  <!-- HOME -->
+  <section class="page" id="home">
+
+    <h2>Understanding Homelessness in Chicago</h2>
+
     <p>
-      Every number represents a person, a family, and a
-      community. Explore the latest available citywide data.
+      Every number represents a person, a family, and a community.
+      Explore the latest available citywide data.
     </p>
-  </div>
 
-  <div class="stat-cards">
-    <div class="stat-card">
-      <span>Total identified</span>
-      <strong>6,527</strong>
-      <small>People experiencing homelessness</small>
-    </div>
+    <div class="stat-cards">
 
-    <div class="stat-card">
-      <span>Sheltered</span>
-      <strong>4,886</strong>
-      <small>Living in shelter programs</small>
-    </div>
-
-    <div class="stat-card">
-      <span>Unsheltered</span>
-      <strong>1,641</strong>
-      <small>Street or other unsheltered locations</small>
-    </div>
-  </div>
-
-  <div class="chart-panel">
-    <div class="chart-top">
-      <div>
-        <p class="eyebrow">EXPLORE THE DATA</p>
-        <h3>Population Breakdown</h3>
+      <div class="glass-card">
+        <span>Total Identified</span>
+        <strong>6,527</strong>
+        <small>People experiencing homelessness</small>
       </div>
 
-      <label for="dataSelector">Choose a category</label>
+      <div class="glass-card">
+        <span>Sheltered</span>
+        <strong>4,886</strong>
+        <small>People in shelter programs</small>
+      </div>
+
+      <div class="glass-card">
+        <span>Unsheltered</span>
+        <strong>1,641</strong>
+        <small>People in unsheltered locations</small>
+      </div>
+
+    </div>
+
+    <div class="glass-card chart-panel">
+
+      <h3>Explore the Population</h3>
+
+      <label for="dataSelector">Choose a category:</label>
+
       <select id="dataSelector">
-        <option value="housing">Sheltered vs. Unsheltered</option>
-        <option value="age">Age distribution</option>
-        <option value="race">Race & ethnicity</option>
-        <option value="sex">Sex at birth</option>
+        <option value="housing">Housing Status</option>
+        <option value="age">Age Distribution</option>
+        <option value="race">Race & Ethnicity</option>
+        <option value="sex">Sex at Birth</option>
       </select>
+
+      <div class="chart-container">
+        <canvas id="homelessChart"></canvas>
+      </div>
+
+      <p id="chartDescription" aria-live="polite"></p>
+
     </div>
 
-    <div class="chart-container">
-      <canvas id="homelessChart"></canvas>
+    <div class="data-note">
+      <p>
+        <strong>About the data:</strong> City of Chicago 2026
+        Point-in-Time Count, conducted January 22, 2026.
+        This represents a one-night snapshot of homelessness.
+      </p>
+
+      <p>
+        Source: City of Chicago DFSS and University of Illinois
+        Chicago, 2026 Point-in-Time Count & Survey Report.
+      </p>
     </div>
 
-    <p id="chartDescription" class="chart-description"
-       aria-live="polite">
-      Approximately three out of four people counted
-      were staying in sheltered programs.
-    </p>
-  </div>
+  </section>
 
-  <div class="data-note">
-    <strong>About this data</strong>
+
+  <!-- RESOURCES -->
+  <section class="page hidden" id="resources">
+
+    <h2>Chicago Community Resources</h2>
+
     <p>
-      Data comes from the City of Chicago 2026 Point-in-Time
-      Count, conducted January 22, 2026. The count represents
-      a one-night snapshot, not everyone who experienced
-      homelessness throughout the year.
+      Find assistance with housing, food, employment,
+      and other community services.
     </p>
-    <p>
-      Source: City of Chicago DFSS and University of Illinois
-      Chicago, 2026 Point-in-Time Count & Survey Report.
-    </p>
-  </div>
-</section>
+
+    <input
+      type="search"
+      id="searchInput"
+      placeholder="Search resources..."
+      aria-label="Search community resources"
+    >
+
+    <div id="resourceContainer"></div>
+
+  </section>
+
+
+  <!-- ABOUT -->
+  <section class="page hidden" id="about">
+
+    <div class="glass-card about-card">
+
+      <h2>About LifeLine</h2>
+
+      <p>
+        LifeLine is a community resource guide created to help
+        individuals and families in Chicago find access to
+        essential resources and support.
+      </p>
+
+      <p>
+        Navigating homelessness and housing insecurity can be
+        overwhelming. Finding reliable information should not
+        make that experience more difficult.
+      </p>
+
+      <p>
+        This website brings together information about housing,
+        emergency shelters, food assistance, employment, and
+        community support in one accessible location.
+      </p>
+
+      <h3>Our Mission</h3>
+
+      <p>
+        To make community resources easier to find, understand,
+        and access. Everyone deserves an opportunity to find
+        stability, support, and hope.
+      </p>
+
+      <p><strong>Find Help. Find Housing. Find Hope.</strong></p>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>LifeLine | Chicago Community Resource Guide</p>
+  <p>Created by Arnelle Comrie | November 2026</p>
+</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="script.js"></script>
