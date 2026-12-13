@@ -29,7 +29,7 @@ body {
 /* Header */
 
 header {
-  background: #020887;
+  background: #ADC698;
   color: white;
   text-align: center;
   padding: 30px 20px;
@@ -52,9 +52,9 @@ nav {
 }
 
 button {
-  background: #E0B354;
+  background: #D0E3C4;
   color: #222;
-  border: 2px solid #E0B354;
+  border: 2px solid #;
   border-radius: 6px;
   padding: 12px 24px;
   font-size: 16px;
@@ -224,7 +224,7 @@ input {
 /* Footer */
 
 footer {
-  background: #020887;
+  background: #ADC698;
   color: white;
   text-align: center;
   padding: 20px;
