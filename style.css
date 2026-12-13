@@ -102,6 +102,25 @@ select:focus-visible {
   display: none;
 }
 
+/* Understanding That Life Happens */
+.intro-card {
+  background: rgba(173, 198, 152, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(173, 198, 152, 0.8);
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 900px;
+  margin: 25px auto;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.intro-card p {
+  color: #174C3C;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
 /* Green Glass Cards */
 
 .glass-card {
@@ -276,3 +295,5 @@ footer {
     transition: none !important;
   }
 }
+
+
