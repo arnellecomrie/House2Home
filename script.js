@@ -220,8 +220,8 @@ function updateChart(category) {
       datasets: [{
         label: data.title,
         data: data.values,
-        backgroundColor: "#2586a6",
-        hoverBackgroundColor: "#174e67",
+        backgroundColor: "#ACD698",
+        hoverBackgroundColor: "#DOE3C4",
         borderRadius: 6,
         maxBarThickness: 55
       }]
