@@ -17,6 +17,7 @@ body {
   color: #222;
   font-family: Arial, sans-serif;
   line-height: 1.6;
+  border: ridge 15px #ADC698;
 }
 
 /* Custom font */
