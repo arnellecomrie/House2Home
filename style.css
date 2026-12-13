@@ -1,11 +1,8 @@
-
 /* ========================
-   LIFELINE | Community Resource Guide
-   Arnelle Comrie
-   November 2026
+   LIFELINE
+   Community Resource Guide
 ======================== */
 
-/* Main website */
 * {
   box-sizing: border-box;
 }
@@ -15,96 +12,78 @@ html {
 }
 
 body {
-  background-image: url('paper.gif');
-  background-color: #F4F0E8;
-  font-family: Arial, sans-serif;
   margin: 0;
+  background: #F4F0E8 url('paper.gif');
   color: #222;
+  font-family: Arial, sans-serif;
   line-height: 1.6;
 }
 
 /* Custom font */
+
 @font-face {
   font-family: 'graf';
   src: url('Graf.ttf');
 }
 
 /* Header */
+
 header {
-  background-color: #020887;
+  background: #020887;
   color: white;
   text-align: center;
   padding: 30px 20px;
 }
 
-.glass-panel {
-  background: rgba(255, 255, 255, 0.2);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  border-radius: 16px;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-  padding: 20px;
-}
-
 header h1 {
   font-family: 'graf', Arial, sans-serif;
-  font-size: clamp(32px, 5vw, 48px);
-  margin: 10px 0;
-}
-
-header p {
-  font-size: 18px;
-  margin: 10px 0;
+  font-size: clamp(35px, 5vw, 48px);
+  margin: 5px;
 }
 
 /* Navigation */
+
 nav {
-  margin-top: 20px;
   display: flex;
   justify-content: center;
-  align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 12px;
+  margin-top: 20px;
 }
 
 button {
-  background-color: #E0B354;
+  background: #E0B354;
   color: #222;
   border: 2px solid #E0B354;
   border-radius: 6px;
-  padding: 14px 22px;
-  margin: 5px;
-  cursor: pointer;
+  padding: 12px 24px;
   font-size: 16px;
   font-weight: bold;
-  min-height: 48px;
-  transition: background-color 0.2s ease,
-              color 0.2s ease,
-              transform 0.2s ease;
+  cursor: pointer;
+  transition: 0.2s;
 }
 
 button:hover {
-  background-color: #F4F0E8;
-  border-color: #F4F0E8;
+  background: #F4F0E8;
   transform: translateY(-2px);
 }
 
-/* Keyboard navigation */
 button:focus-visible,
 a:focus-visible,
-input:focus-visible {
+input:focus-visible,
+select:focus-visible {
   outline: 3px solid #E0B354;
   outline-offset: 4px;
 }
 
 /* Page sections */
+
 .page {
+  max-width: 1100px;
+  min-height: 450px;
+  margin: auto;
   padding: 40px 20px;
   text-align: center;
-  min-height: 400px;
-  max-width: 1200px;
-  margin: auto;
 }
 
 .page h2 {
@@ -113,151 +92,177 @@ input:focus-visible {
 }
 
 .page p {
-  font-size: 17px;
   max-width: 750px;
   margin: 15px auto;
 }
 
-/* Hide pages */
 .hidden {
   display: none;
 }
 
-/* Welcome highlight */
-.highlight {
-  background-color: #E0B354;
-  color: #222;
+/* Transparent glass cards */
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 14px;
   padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Statistics */
+
+.stat-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.stat-cards span,
+.stat-cards strong,
+.stat-cards small {
+  display: block;
+}
+
+.stat-cards strong {
+  color: #020887;
+  font-size: 36px;
+  margin: 8px 0;
+}
+
+.stat-cards small {
+  font-size: 14px;
+}
+
+/* Chart */
+
+.chart-panel {
   margin: 30px auto;
-  max-width: 600px;
-  border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
 
-.highlight h2 {
-  color: #222;
-}
-
-/* Resource cards */
-.resource-card {
-  background-color: #fff;
-  color: #222;
-  border: 4px ridge #174C3C;
-  padding: 25px;
-  margin: 20px auto;
-  width: 100%;
-  max-width: 550px;
-  border-radius: 10px;
-  text-align: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  transition: transform 0.2s ease,
-              box-shadow 0.2s ease;
-}
-
-.resource-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
-}
-
-.resource-card h2,
-.resource-card h3 {
+.chart-panel h3 {
   color: #174C3C;
-  margin-top: 0;
 }
 
-.resource-card p {
+select {
+  padding: 12px;
+  margin: 15px;
+  border: 2px solid #174C3C;
+  border-radius: 6px;
+  font-size: 15px;
+  background: white;
+}
+
+.chart-container {
+  position: relative;
+  height: 350px;
+  width: 100%;
+}
+
+#chartDescription {
+  margin-top: 20px;
+}
+
+/* Data source */
+
+.data-note {
+  margin: 25px auto;
+  padding: 15px;
+  border-left: 4px solid #E0B354;
+  text-align: left;
+  max-width: 800px;
+}
+
+/* Resource search */
+
+input {
+  display: block;
+  width: 90%;
+  max-width: 450px;
+  margin: 25px auto;
+  padding: 14px;
+  border: 2px solid #174C3C;
+  border-radius: 6px;
   font-size: 16px;
 }
 
-/* Resource links */
+/* Resource cards */
+
+.resource-card {
+  max-width: 550px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.resource-card h3,
+.about-card h3 {
+  color: #174C3C;
+}
+
 .resource-card a,
-.highlight a {
+.about-card a {
   color: #020887;
   font-weight: bold;
   text-decoration: underline;
   text-underline-offset: 3px;
-  padding: 5px;
 }
 
-.resource-card a:hover,
-.highlight a:hover {
+.resource-card a:hover {
   color: #174C3C;
 }
 
-/* Search bar */
-input {
-  padding: 14px;
-  width: 90%;
-  max-width: 450px;
-  margin: 20px auto;
-  display: block;
-  border: 2px solid #174C3C;
-  border-radius: 6px;
-  font-size: 16px;
-  background-color: white;
-  color: #222;
-}
+/* About */
 
-input::placeholder {
-  color: #555;
+.about-card {
+  max-width: 800px;
+  margin: 20px auto;
 }
 
 /* Footer */
+
 footer {
-  background-color: #020887;
+  background: #020887;
   color: white;
   text-align: center;
-  padding: 25px 20px;
-  margin-top: 30px;
+  padding: 20px;
 }
 
-footer p {
-  margin: 5px;
-  font-size: 15px;
-}
+/* Mobile */
 
-/* Mobile responsiveness */
-@media screen and (max-width: 600px) {
-
-  header {
-    padding: 20px 12px;
-  }
-
-  header h1 {
-    font-size: 32px;
-  }
+@media (max-width: 600px) {
 
   nav {
     flex-direction: column;
-    width: 100%;
+    align-items: center;
   }
 
   nav button {
     width: 90%;
     max-width: 350px;
-    margin: 4px auto;
+  }
+
+  .stat-cards {
+    grid-template-columns: 1fr;
   }
 
   .page {
     padding: 25px 15px;
   }
 
-  .highlight {
-    padding: 20px;
-    margin: 20px auto;
+  .glass-card {
+    padding: 18px;
   }
 
-  .resource-card {
-    padding: 20px 15px;
-    margin: 15px auto;
-  }
-
-  input {
-    width: 100%;
+  .chart-container {
+    height: 300px;
   }
 }
 
-/* Reduced motion accessibility */
+/* Accessibility */
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -266,8 +271,6 @@ footer p {
   *,
   *::before,
   *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
+    transition: none !important;
   }
 }
