@@ -201,12 +201,12 @@ input {
 
 .resource-card h3,
 .about-card h3 {
-  color: #ADC698;
+  color: #26413C;
 }
 
 .resource-card a,
 .about-card a {
-  color: #ADC698;
+  color: #26413C;
   font-weight: bold;
   text-decoration: underline;
   text-underline-offset: 3px;
