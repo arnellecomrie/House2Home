@@ -102,13 +102,13 @@ select:focus-visible {
   display: none;
 }
 
-/* Transparent glass cards */
+/* Green Glass Cards */
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.45);
+  background: rgba(173, 198, 152, 0.35);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(173, 198, 152, 0.7);
   border-radius: 14px;
   padding: 25px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
