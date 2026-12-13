@@ -130,7 +130,7 @@ select:focus-visible {
 }
 
 .stat-cards strong {
-  color: #020887;
+  color: #ADC698;
   font-size: 36px;
   margin: 8px 0;
 }
@@ -146,7 +146,7 @@ select:focus-visible {
 }
 
 .chart-panel h3 {
-  color: #174C3C;
+  color: #ADC698;
 }
 
 select {
@@ -173,7 +173,7 @@ select {
 .data-note {
   margin: 25px auto;
   padding: 15px;
-  border-left: 4px solid #E0B354;
+  border-left: 4px solid #ADC698;
   text-align: left;
   max-width: 800px;
 }
@@ -201,12 +201,12 @@ input {
 
 .resource-card h3,
 .about-card h3 {
-  color: #174C3C;
+  color: #ADC698;
 }
 
 .resource-card a,
 .about-card a {
-  color: #020887;
+  color: #ADC698;
   font-weight: bold;
   text-decoration: underline;
   text-underline-offset: 3px;
