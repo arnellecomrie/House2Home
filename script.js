@@ -241,7 +241,7 @@ function updateChart(category) {
         title: {
           display: true,
           text: data.title,
-          color: "#243746",
+          color: "#ADC698",
           font: {
             size: 15
           }
